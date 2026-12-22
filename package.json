@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@rollup/wasm-node": "^5.0.2"
+  }
+}

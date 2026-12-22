@@ -1,0 +1,75 @@
+
+.resources-page {
+  padding: 50px 8%;
+  min-height: 80vh;
+}
+
+.resources-page h1 {
+  color: #8b245e;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.resources-page > p {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.filter-section {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.filter-section input,
+.filter-section select {
+  padding: 12px;
+  border: 1px solid #d9a5c2;
+  border-radius: 6px;
+  width: 280px;
+}
+
+.resource-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.resource-item {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #00000012;
+}
+
+.resource-item h2 {
+  color: #a12c72;
+  margin-bottom: 12px;
+}
+
+.resource-item span {
+  color: #8b245e;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.resource-item p {
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 650px) {
+  .resource-list {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-section {
+    flex-direction: column;
+  }
+
+  .filter-section input,
+  .filter-section select {
+    width: 100%;
+  }
+}

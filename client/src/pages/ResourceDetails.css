@@ -1,0 +1,52 @@
+
+.details-container {
+  min-height: 80vh;
+  padding: 50px 8%;
+  background: #fff8fc;
+}
+
+.details-card {
+  max-width: 750px;
+  margin: auto;
+  padding: 35px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px #00000015;
+}
+
+.details-card h1 {
+  color: #8b245e;
+  margin-bottom: 20px;
+}
+
+.details-category {
+  display: inline-block;
+  color: #a12c72;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.details-card h3 {
+  color: #8b245e;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.details-card p {
+  line-height: 1.7;
+}
+
+.details-card a {
+  color: #a12c72;
+  font-weight: bold;
+}
+
+.back-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 20px;
+  background: #a12c72;
+  color: white !important;
+  text-decoration: none;
+  border-radius: 6px;
+}
