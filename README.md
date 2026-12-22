@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Women Support Awareness Portal
 
 ## Project Overview
@@ -46,3 +47,6 @@ http://localhost:5173/
 
 ## Purpose
 To provide women with useful awareness and support-related information through a simple web application.
+=======
+# 5.-Women-Support-Awareness-Portal
+>>>>>>> 2e233a81098cff7eba6fae451ffdb77dfa83a578
